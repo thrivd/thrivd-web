@@ -1,4 +1,4 @@
-# Thrivd - Python Cohort 1.0 Landing Page
+# Thrivd 
 
 A modern, professional landing page for Thrivd Education Platform's Python Cohort 1.0 launch.
 
